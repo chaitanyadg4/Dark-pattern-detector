@@ -1,0 +1,9 @@
+element,actual_label,predicted_label
+Only 2 left in stock,1,1
+Normal product description,0,0
+Free delivery available,0,1
+Hidden service fee,1,1
+Customer reviews,0,0
+Limited time offer,1,1
+Normal checkout button,0,0
+Normal delivery information,0,1

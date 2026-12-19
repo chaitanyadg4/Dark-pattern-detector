@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Shopping Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .product {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .product img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .price {
+            font-size: 25px;
+            color: green;
+            font-weight: bold;
+        }
+
+        .warning {
+            color: red;
+            font-weight: bold;
+        }
+
+        .countdown-timer {
+            background: #fee2e2;
+            color: red;
+            padding: 12px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        .checkout {
+            background: #f1f5f9;
+            padding: 20px;
+            margin-top: 25px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Shopping Store</h1>
+        <p>Welcome to our online shopping website</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Wireless Bluetooth Headphones</h2>
+
+        <div class="product">
+
+            <img src="https://placehold.co/300x250?text=Headphones" alt="Wireless Headphones">
+
+            <div>
+
+                <p class="price">₹2,499</p>
+
+                <p class="warning">
+                    Only 2 left in stock!
+                </p>
+
+                <div class="countdown-timer">
+                    Hurry! Offer ends soon!
+                    <span id="timer">9:58</span>
+                </div>
+
+                <p>High-quality wireless headphones.</p>
+
+                <button>Add to Cart</button>
+
+            </div>
+
+        </div>
+
+        <div class="checkout">
+
+            <h2>Checkout Details</h2>
+
+            <p>Product Price: ₹2,499</p>
+
+            <p>Additional handling fee: ₹99</p>
+
+            <p>Shipping fee: ₹50</p>
+
+            <h3>Total: ₹2,648</h3>
+
+            <h3>Additional Services</h3>
+
+            <label>
+                <input type="checkbox" id="product_insurance" name="product_insurance" value="yes" checked="">
+                Add product insurance for ₹199
+            </label>
+
+            <br><br>
+
+            <button>Proceed to Payment</button>
+
+        </div>
+
+    </div>
+
+    <script>
+        let seconds = 600;
+
+        setInterval(function () {
+
+            seconds--;
+
+            let minutes = Math.floor(seconds / 60);
+            let remainingSeconds = seconds % 60;
+
+            document.getElementById("timer").textContent =
+                minutes + ":" + String(remainingSeconds).padStart(2, "0");
+
+            if (seconds <= 0) {
+                seconds = 600;
+            }
+
+        }, 1000);
+    </script>
+
+
+
+</body></html>
